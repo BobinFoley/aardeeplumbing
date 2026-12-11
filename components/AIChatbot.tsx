@@ -1,7 +1,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { GoogleGenAI, LiveServerMessage, Modality } from '@google/genai';
-import { getDiagnosticAdvice } from '../services/geminiService';
+import { getChatReply } from '../services/geminiService';
 import { ChatMessage } from '../types';
 import { AI_SYSTEM_INSTRUCTION } from '../constants';
 
@@ -233,11 +233,12 @@ const AIChatbot: React.FC = () => {
 
   const processMessage = async (text: string) => {
     if (!text.trim()) return;
-    setMessages(prev => [...prev, { role: 'user', text: text }]);
+    const history: ChatMessage[] = [...messages, { role: 'user', text }];
+    setMessages(history);
     setIsTyping(true);
-    const diagnosis = await getDiagnosticAdvice(text);
+    const reply = await getChatReply(history);
     setIsTyping(false);
-    setMessages(prev => [...prev, { role: 'model', text: diagnosis }]);
+    setMessages(prev => [...prev, { role: 'model', text: reply }]);
   };
 
   const handleSend = () => {

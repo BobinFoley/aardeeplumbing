@@ -3,7 +3,7 @@ import React from 'react';
 
 const Hero: React.FC = () => {
   return (
-    <section className="relative h-screen flex items-end pb-24 md:pb-0 md:items-center overflow-hidden bg-blue-950">
+    <section className="relative h-screen flex items-end pb-44 md:pb-0 md:items-center overflow-hidden bg-blue-950">
       {/* Background Image - Full Size */}
       <div className="absolute inset-0 z-0">
         {/* Mobile Image */}

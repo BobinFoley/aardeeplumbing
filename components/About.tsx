@@ -25,7 +25,7 @@ const About: React.FC = () => {
 
           <div className="lg:w-1/2">
             <h2 className="text-blue-600 font-bold uppercase tracking-widest text-sm mb-3">Our Story</h2>
-            <h3 className="text-4xl md:text-5xl font-black text-blue-900 mb-8 leading-tight">Your Local Foley Al Plumbing Experts.</h3>
+            <h3 className="text-4xl md:text-5xl font-black text-blue-900 mb-8 leading-tight">Your Local Foley, AL Plumbing Experts.</h3>
             
             <p className="text-gray-600 text-lg mb-6 leading-relaxed">
               Aardee Plumbing began with a simple mission: to provide the highest quality plumbing services while maintaining an uncompromising level of integrity and customer service.

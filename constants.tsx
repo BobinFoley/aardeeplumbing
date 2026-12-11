@@ -90,7 +90,7 @@ export const SERVICES: Service[] = [
     id: 'gas-line',
     title: 'Gas Line Service',
     description: 'Certified gas line installation and leak detection for stoves, fireplaces, and pools.',
-    icon: 'fa-solid fa-pipe-valve'
+    icon: 'fa-solid fa-fire-burner'
   },
   {
     id: 'sewer',

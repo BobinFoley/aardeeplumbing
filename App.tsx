@@ -370,7 +370,7 @@ const App: React.FC = () => {
                 <span className="font-bold text-xl tracking-tighter">BBB ACCREDITED</span>
               </div>
               <div className="flex items-center space-x-3 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all cursor-default">
-                <i className="fa-solid fa-house-shield text-3xl text-blue-600"></i>
+                <i className="fa-solid fa-shield-halved text-3xl text-blue-600"></i>
                 <span className="font-bold text-xl tracking-tighter">INSURED PLUMBING</span>
               </div>
               <div className="flex items-center space-x-3 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all cursor-default">
